@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+streamlit
+joblib
+Path
+datetime
+matplotlib.pyplot
+seaborn
